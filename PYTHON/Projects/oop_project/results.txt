@@ -1,0 +1,97 @@
+{
+    "University": "Codegnan University",
+    "Department": "PFS-VSP-007",
+    "Students": [
+        {
+            "student_id": "CGVI0529",
+            "name": "kaushik",
+            "major": "Computer science",
+            "gpa": 6.5,
+            "courses": [
+                "Aptitude"
+            ]
+        },
+        {
+            "student_id": "CGVI0527",
+            "name": "Vijay",
+            "major": "Computer science",
+            "gpa": 7.9,
+            "courses": [
+                "FastAPI"
+            ]
+        },
+        {
+            "student_id": "CGVI0241",
+            "name": "Bala",
+            "major": "Computer science",
+            "gpa": 7.5,
+            "courses": [
+                "Python"
+            ]
+        }
+    ],
+    "faculty": [
+        {
+            "faculty_id": "CGTD01",
+            "name": "Saketh",
+            "department": "PFS-VSP-007",
+            "courses": [
+                "Python"
+            ]
+        },
+        {
+            "faculty_id": "CGTD101",
+            "name": "Yogitha",
+            "department": "PFS-VSP-007",
+            "courses": [
+                "Aptitude"
+            ]
+        },
+        {
+            "faculty_id": "CGTD045",
+            "name": "Mallikarjun",
+            "department": "PFS-VSP-007",
+            "courses": [
+                "FastAPI"
+            ]
+        }
+    ],
+    "courses": [
+        {
+            "course_id": "CGVI0101",
+            "name": "Python",
+            "credits": 10,
+            "schedule": {
+                "Monday": "9:00AM - 11:00AM",
+                "Wednesday": "2:00PM - 4:00PM"
+            },
+            "students": [
+                "Bala"
+            ]
+        },
+        {
+            "course_id": "CGVI0102",
+            "name": "Aptitude",
+            "credits": 5,
+            "schedule": {
+                "Tuesday": "10:00AM - 12:00AM",
+                "Thursday": "1:00PM - 3:00PM"
+            },
+            "students": [
+                "kaushik"
+            ]
+        },
+        {
+            "course_id": "CGVI0103",
+            "name": "FastAPI",
+            "credits": 10,
+            "schedule": {
+                "Friday": "9:00AM - 11:00AM",
+                "Saturday": "2:00PM - 4:00PM"
+            },
+            "students": [
+                "Vijay"
+            ]
+        }
+    ]
+}
